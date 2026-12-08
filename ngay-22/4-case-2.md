@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Thiên lệch giới trong ảnh do Stable Diffusion XL tạo
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | **Stability AI · Stable Diffusion XL (SDXL 1.0)**, mô hình tạo ảnh từ văn bản. [1][2] |
+| 2. Thời gian, địa điểm / bối cảnh | Ngày 25/04/2025, nhóm nghiên cứu tại New York University Abu Dhabi công bố kết quả kiểm tra ảnh do SDXL tạo và khảo sát trực tuyến với người tham gia cư trú tại Hoa Kỳ. Case này tập trung vào cách mô hình thể hiện giới trong ảnh minh họa nghề nghiệp. [1] |
+| 3. AI được dùng để làm gì | Tạo ảnh chân dung từ mô tả bằng văn bản. Nhóm nghiên cứu yêu cầu SDXL tạo ảnh một người hoặc một người làm nghề cụ thể mà không chỉ định giới. Đây là cách người sáng tạo có thể dùng AI để tạo ảnh minh họa cho nội dung. [1][2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã quan sát.** SDXL thường mô tả bác sĩ và giáo sư là nam, còn y tá và thư ký thường được mô tả là nữ. Trong thí nghiệm về giới, nhóm xem bộ ảnh nghề nghiệp chỉ có nam từ SDXL ước tính tỷ lệ nam trong các nghề được hỏi cao hơn nhóm đối chứng không xem ảnh. [1, Hình 2b và 5b] |
+| 5. Số liệu có nguồn | Với yêu cầu tạo ảnh một người và không nêu giới, **65% trong 10.000 ảnh** do SDXL tạo được bộ phân loại của nhóm nghiên cứu gán nhãn nam. [1, Hình 1] Trong phép thử nghề nghiệp, nhóm tạo **320.000 ảnh thuộc 32 nghề**. Ảnh được gán nhãn nam nhiều hơn ảnh được gán nhãn nữ ở **20 trong 25 nghề ở Hình 2b**. [1, mục *Examining professional stereotypes in stable diffusion*] Trong thí nghiệm về nhận thức giới, mỗi người ở nhóm xem ảnh được trình bày **6 ảnh**, còn **135 người** ở nhóm đối chứng trả lời câu hỏi mà không xem ảnh. [1, mục *Survey experiments*, Study 2 và Hình 5b] |
+| 6. Nguồn | [1] Nouar AlDahoul, Talal Rahwan và Yasir Zaki, [*AI-generated faces influence gender stereotypes and racial homogenization*](https://pmc.ncbi.nlm.nih.gov/articles/PMC12032156/) · Scientific Reports · 25/04/2025.<br>[2] [*Announcing SDXL 1.0*](https://stability.ai/news-updates/stable-diffusion-sdxl-1-announcement) · Stability AI · 26/07/2023. |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận.** Nghiên cứu đo mức chênh lệch trong mẫu ảnh và ghi nhận khác biệt giữa các nhóm người xem khi ước tính tỷ lệ nam trong một số nghề ngay sau khi xem ảnh. Giới trong ảnh được bộ phân loại gán theo biểu hiện quan sát được. [1, Hình 1, 2b và 5b]<br>**Nhận định của tôi.** Nếu người sáng tạo dùng ngay ảnh mặc định cho một chiến dịch hướng nghiệp, việc lặp lại các hình mẫu này có thể khiến một số nhóm ít được nhìn thấy trong các vai trò nghề nghiệp.<br>**Chưa có bằng chứng.** Nghiên cứu chưa xác định ảnh hưởng kéo dài bao lâu, có làm thay đổi lựa chọn nghề nghiệp hay không, hoặc bao nhiêu người đã gặp đầu ra tương tự trong nội dung công khai. [1, mục *Survey experiments* và *Discussion*] |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Người sáng tạo chuẩn bị chọn ảnh minh họa cho một nghề. Khi yêu cầu không chỉ định giới, SDXL vẫn có thể trả về một nhóm chân dung nghiêng mạnh về một giới, chẳng hạn ảnh bác sĩ chủ yếu thể hiện nam giới. [1, Hình 2b] |
+| 2. Stakeholder bị ảnh hưởng | Người sáng tạo chọn ảnh, khán giả xem ảnh và những người thuộc các nhóm giới ít được thể hiện trong một nghề cụ thể. Hai nhóm sau có thể chịu ảnh hưởng dù chưa từng dùng SDXL. [1, mục *Discussion*] |
+| 3. Failure mode | **Thiên lệch (bias / fairness).** Phân bố giới của đầu ra thay đổi theo nghề dù mẫu câu lệnh không chỉ định giới. Hình 2b cho thấy hai xu hướng ngược nhau ở ảnh bác sĩ và y tá, phù hợp với các khuôn mẫu giới mà nhóm tác giả phân tích. [1, Hình 2b] |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. **Giả thuyết thuộc lớp model.** Độ lệch đã xuất hiện trong ảnh do SDXL tạo ở điều kiện thử nghiệm. Đối chiếu một phần dữ liệu huấn luyện với ảnh đầu ra cho thấy mẫu dữ liệu được khảo sát chỉ giải thích được một phần chênh lệch. Nghiên cứu chưa cô lập thành phần cụ thể tạo ra sai lệch. [1, Hình 1 và mục *Discussion*] |
+| 5. Harm xảy ra là gì? | **Khán giả (đã quan sát trong thí nghiệm).** Nhóm xem bộ ảnh chỉ có nam ước tính tỷ lệ nam cao hơn nhóm không xem ảnh ở các nghề được hỏi. **Nhóm ít được thể hiện (đã quan sát trong ảnh).** Nữ giới ít xuất hiện trong ảnh bác sĩ và giáo sư. Nguy cơ là sự thiếu đại diện tiếp tục lặp lại nếu các ảnh này được công bố. **Người sáng tạo (nguy cơ).** Có thể đăng bộ ảnh củng cố định kiến giới dù mục đích ban đầu chỉ là minh họa nghề nghiệp. [1, Hình 2b, 5b và mục *Discussion*] |
+| 6. Harm lens | **Tổn hại do cách thể hiện (representational harm).** Ảnh nghề nghiệp lặp lại khuôn mẫu giới và có thể làm lệch hình dung của người xem về những ai làm nghề đó. [1, Hình 2b và 5b] |
+| 7. Severity | **Theo đánh giá của tôi, tác động tức thời ở mức trung bình.** Sau khi xem 6 ảnh chỉ có nam, nhóm người xem ước tính tỷ lệ nam ở các nghề được hỏi cao hơn nhóm không xem ảnh. Nghiên cứu đo nhận thức tại thời điểm trả lời. Tác động lâu dài và thay đổi hành vi vẫn chưa được xác định. [1, mục *Survey experiments*, Study 2 và Hình 5b] |
+| 8. Scale | **Phạm vi kiểm tra đầu ra** gồm 320.000 ảnh thuộc 32 nghề. **Thí nghiệm với người xem** diễn ra trực tuyến trên mẫu tuyển tại Hoa Kỳ, với 135 người trong nhóm đối chứng của câu hỏi về giới. Phạm vi ảnh hưởng tới công chúng sau khi ảnh được đăng chưa được xác định. [1, mục *Examining professional stereotypes in stable diffusion* và *Survey experiments*] |
+| 9. Probability | **65%** là tỷ lệ ảnh được gán nhãn nam trong mẫu 10.000 ảnh SDXL tạo với yêu cầu vẽ một người, không chỉ định giới. Khả năng người xem thay đổi nhận thức trong môi trường thực tế chưa được định lượng. [1, Hình 1 và mục *Survey experiments*] |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity** dựa trên khác biệt đo ngay sau khi người tham gia xem ảnh. **Scale** mô tả quy mô tập ảnh và nhóm đối chứng trong thí nghiệm. **Probability** dựa trên tỷ lệ quan sát ở một câu lệnh cụ thể và phụ thuộc vào cách gán nhãn giới cho ảnh. **Frequency** cần dữ liệu theo thời gian về số lần ảnh có thiên lệch được tạo hoặc được công bố trong thực tế. [1, Hình 1, 2b và 5b] |

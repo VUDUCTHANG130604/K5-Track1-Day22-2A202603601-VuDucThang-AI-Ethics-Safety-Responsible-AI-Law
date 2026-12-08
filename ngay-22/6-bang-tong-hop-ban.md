@@ -2,24 +2,21 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: 2
+- Thành viên và ngành: Bùi Mạnh Linh — Y tế, Vũ Đức Thắng — Content creator
 
 ## A · Tổng hợp theo ngành
 
-Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung một dòng. Thêm hoặc xóa dòng cho vừa số ngành.
-
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Y tế / symptom checker / health assistant (Bùi Mạnh Linh) | **Cao.** Cảnh báo sớm và quyết định ưu tiên chăm sóc có thể ảnh hưởng trực tiếp đến sức khỏe, tính mạng và cơ hội tiếp cận hỗ trợ của bệnh nhân. | Epic Sepsis Model cho thấy nguy cơ chậm nhận diện nhiễm trùng huyết (**injury**). Case Optum cho thấy sự bất bình đẳng trong lựa chọn bệnh nhân được hỗ trợ thêm (**opportunity loss**, **dignity loss**). [Nghiên cứu Epic](https://pubmed.ncbi.nlm.nih.gov/34152373/) · [Nghiên cứu thuật toán chăm sóc](https://pubmed.ncbi.nlm.nih.gov/31649194/) | **Model có căn cứ ở Optum** vì thuật toán dùng chi phí y tế để đại diện cho nhu cầu chăm sóc. **Epic** đạt AUROC 0,63 trong kiểm định hồi cứu tại Michigan Medicine. Nguồn gốc của hiệu năng thấp còn chưa rõ. Vai trò của giao diện và ngưỡng cảnh báo là **giả thuyết** trong bản tổng hợp của thành viên. [Nghiên cứu Epic](https://pubmed.ncbi.nlm.nih.gov/34152373/) · [Nghiên cứu thuật toán chăm sóc](https://pubmed.ncbi.nlm.nih.gov/31649194/) | **Rất cao.** Kiểm định độc lập trước khi triển khai và xem kết quả theo nhóm bệnh nhân. Đội ngũ lâm sàng xem xét cảnh báo và quyết định ảnh hưởng đến tiếp cận chăm sóc trước khi áp dụng, có quyền gạt kết quả và theo dõi khả năng bỏ sót sau triển khai. |
+| Content creator (Vũ Đức Thắng) | **Trung bình** ở bước tạo bản nháp hoặc ảnh minh họa có thể sửa trước khi đăng. **Cao** nếu nội dung mô phỏng người thật hoặc ảnh hưởng đến quyết định chi tiền. [Industry Risk Snapshot](2-industry-snapshot.md) | Rytr cho thấy nguy cơ **thông tin sai lệch** về trải nghiệm khách hàng và **thiệt hại tài chính** nếu người mua dựa vào đánh giá thiếu căn cứ. [Case Rytr](3-case-1.md) | **System message và grounding (giả thuyết).** Rytr tự thêm chi tiết về dịch vụ ngoài dữ liệu đầu vào. Kiến trúc và quy tắc ràng buộc đầu ra chưa được công bố. [Harm Map của Rytr](3-case-1.md#harm-map-worksheet) | **Cao** trước khi đăng nội dung mô phỏng người thật hoặc có tuyên bố ảnh hưởng đến quyết định mua hàng. Người sáng tạo đối chiếu thông tin và quyền sử dụng tư liệu. Biên tập viên hoặc người phụ trách kênh có quyền dừng đăng khi thiếu căn cứ hoặc sự đồng ý cần thiết. [Industry Risk Snapshot](2-industry-snapshot.md) |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | **Y tế** trong các tình huống được so sánh. Epic có thể bỏ sót cảnh báo lúc bệnh nhân cần được đánh giá sớm. Ở Content creator, người biên tập còn có thể sửa bản nháp Rytr trước khi người mua nhìn thấy. | [Epic Sepsis Model](https://pubmed.ncbi.nlm.nih.gov/34152373/) (Bùi Mạnh Linh — Y tế) · [Rytr tạo nội dung đánh giá](3-case-1.md) (Vũ Đức Thắng — Content creator) |
+| Harm nào hay lặp lại? | Điểm chung là **đầu ra có thể khiến người ra quyết định đánh giá sai**. Điểm rủi ro dựa trên chi phí có thể làm bệnh nhân mất cơ hội được hỗ trợ, còn đánh giá thiếu căn cứ có thể khiến người đọc mua hàng với kỳ vọng sai. Các case hiện có cho thấy hai loại tổn hại khác nhau. | [Thuật toán ưu tiên chăm sóc Optum](https://pubmed.ncbi.nlm.nih.gov/31649194/) (Bùi Mạnh Linh — Y tế) · [Rytr tạo nội dung đánh giá](3-case-1.md) (Vũ Đức Thắng — Content creator) |
+| Layer nào hay bắt đầu lỗi? | **Model** có căn cứ rõ nhất trong case Optum vì lựa chọn chi phí làm mục tiêu dự đoán tạo ra chênh lệch. Epic có kết quả kiểm định hiệu năng, còn vị trí bắt đầu lỗi chưa xác định. **System message và grounding** ở Rytr là giả thuyết. Dữ liệu của bàn chưa đủ để kết luận một lớp lặp lại ở cả hai ngành. | [Thuật toán ưu tiên chăm sóc Optum](https://pubmed.ncbi.nlm.nih.gov/31649194/) và [Epic Sepsis Model](https://pubmed.ncbi.nlm.nih.gov/34152373/) (Bùi Mạnh Linh — Y tế) · [Rytr tạo nội dung đánh giá](3-case-1.md) (Vũ Đức Thắng — Content creator) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | **Y tế** cần kiểm soát chặt hơn ở thời điểm ra quyết định. Đội ngũ lâm sàng cần có quyền gạt kết quả và quy trình phát hiện ca bị bỏ sót, vì kiểm tra riêng các cảnh báo đã xuất hiện sẽ bỏ qua bệnh nhân mà hệ thống không cảnh báo. Với Rytr, người biên tập kiểm chứng lời kể và chặn đăng nếu thiếu căn cứ. | [Epic Sepsis Model](https://pubmed.ncbi.nlm.nih.gov/34152373/) (Bùi Mạnh Linh — Y tế) · [Rytr tạo nội dung đánh giá](3-case-1.md) (Vũ Đức Thắng — Content creator) |
